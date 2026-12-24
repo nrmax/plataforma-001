@@ -7,7 +7,7 @@ async function test() {
     orderNumber: 'TEST-001',
     customerName: 'Wilson Medeiros',
     customerDocument: '21992961808',
-    customerEmail: 'wilson.3ds@gmail.com',
+    customerEmail: 'wilson@nrmax.com.br',
     customerPhone: '11967809326',
     totalValue: 15000,
     productName: 'Plataforma Elevatoria 600kg',
