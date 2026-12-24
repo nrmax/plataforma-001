@@ -6,7 +6,7 @@
 - **Preco:** R$ 21.600,97
 - **Link:** https://checkout.infinitepay.io/wilson-medeiros-mjn/LGGhvv1fde
 - **Webhook:** https://contracts-nine-mu.vercel.app/api/webhook/infinitypay
-- **Site:** plataforma.nrmax.com.br (botao "QUERO A PLATAFORMA")
+- **Site:** https://nrmax.com.br/plataforma (botao "QUERO A PLATAFORMA"; antes em plataforma.nrmax.com.br)
 
 ---
 
